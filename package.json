@@ -1,0 +1,20 @@
+{
+  "name": "afolu-identity",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Generative identity toolkit for the AFOLU projects — wheels, totems, grids and banded panels in the fluxes & explorer palettes, exportable for slides, social, banners, print and animation.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^1.0.2",
+    "vite": "^5.4.0"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "gifenc": "^1.0.3"
+  }
+}
